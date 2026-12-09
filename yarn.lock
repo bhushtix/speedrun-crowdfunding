@@ -2644,7 +2644,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@noble/curves@npm:^1.6.0, @noble/curves@npm:^1.9.7, @noble/curves@npm:~1.9.0":
+"@noble/curves@npm:^1.6.0, @noble/curves@npm:^1.9.0, @noble/curves@npm:^1.9.7, @noble/curves@npm:~1.9.0":
   version: 1.9.7
   resolution: "@noble/curves@npm:1.9.7"
   dependencies:
@@ -2706,7 +2706,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@noble/hashes@npm:1.8.0, @noble/hashes@npm:^1.3.1, @noble/hashes@npm:^1.5.0, @noble/hashes@npm:^1.8.0, @noble/hashes@npm:~1.8.0":
+"@noble/hashes@npm:1.8.0, @noble/hashes@npm:^1.3.1, @noble/hashes@npm:^1.5.0, @noble/hashes@npm:^1.7.0, @noble/hashes@npm:^1.8.0, @noble/hashes@npm:~1.8.0":
   version: 1.8.0
   resolution: "@noble/hashes@npm:1.8.0"
   checksum: 10/474b7f56bc6fb2d5b3a42132561e221b0ea4f91e590f4655312ca13667840896b34195e2b53b7f097ec080a1fdd3b58d902c2a8d0fbdf51d2e238b53808a177e
@@ -4262,7 +4262,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@scure/base@npm:^1.1.3, @scure/base@npm:~1.2.2, @scure/base@npm:~1.2.4, @scure/base@npm:~1.2.5":
+"@scure/base@npm:^1.1.3, @scure/base@npm:^1.2.6, @scure/base@npm:~1.2.2, @scure/base@npm:~1.2.4, @scure/base@npm:~1.2.5":
   version: 1.2.6
   resolution: "@scure/base@npm:1.2.6"
   checksum: 10/c1a7bd5e0b0c8f94c36fbc220f4a67cc832b00e2d2065c7d8a404ed81ab1c94c5443def6d361a70fc382db3496e9487fb9941728f0584782b274c18a4bed4187
@@ -4396,12 +4396,17 @@ __metadata:
     "@scaffold-ui/components": "npm:^0.1.12"
     "@scaffold-ui/debug-contracts": "npm:^0.1.11"
     "@scaffold-ui/hooks": "npm:^0.1.8"
+    "@solana/kit": "npm:^8.5.0"
     "@tailwindcss/postcss": "npm:4.2.4"
     "@tanstack/react-query": "npm:~5.100.5"
     "@trivago/prettier-plugin-sort-imports": "npm:~6.0.2"
     "@types/humanize-duration": "npm:^3"
     "@types/node": "npm:~18.19.130"
     "@types/react": "npm:~19.2.14"
+    "@x402/core": "npm:^2.28.0"
+    "@x402/evm": "npm:^2.28.0"
+    "@x402/extensions": "npm:^2.28.0"
+    "@x402/svm": "npm:^2.28.0"
     abitype: "npm:1.2.4"
     bgipfs: "npm:~0.0.18"
     blo: "npm:~2.0.0"
@@ -4444,6 +4449,33 @@ __metadata:
   version: 9.47.1
   resolution: "@sentry/core@npm:9.47.1"
   checksum: 10/62cc2a0f45d89e3b78f083fe365007e59aed54e20b55ae5b45931cfa8e4d79d457c0c57450c6c7f92cec71fa682cd9cb3b64414fa86273f08cf3d8d06bd99c24
+  languageName: node
+  linkType: hard
+
+"@signinwithethereum/siwe-parser@npm:^4.2.1":
+  version: 4.2.1
+  resolution: "@signinwithethereum/siwe-parser@npm:4.2.1"
+  dependencies:
+    "@noble/hashes": "npm:^1.7.0"
+    apg-js: "npm:^4.4.0"
+  checksum: 10/be730de6513c9dd9ec255f4d3c25f93a8b99bcbe941236270c1d788ab6c8accd1e1d1838110fcad6b17d88ca22c2f174a9ce1900ffeaefb6001ec698b23a5d2c
+  languageName: node
+  linkType: hard
+
+"@signinwithethereum/siwe@npm:^4.1.0":
+  version: 4.2.1
+  resolution: "@signinwithethereum/siwe@npm:4.2.1"
+  dependencies:
+    "@signinwithethereum/siwe-parser": "npm:^4.2.1"
+  peerDependencies:
+    ethers: ^5.7.0 || ^6.13.0
+    viem: ^2.7.0
+  peerDependenciesMeta:
+    ethers:
+      optional: true
+    viem:
+      optional: true
+  checksum: 10/73fa17cbd80f8b383fcd50e731017d06007de81f15be00041dc6eb544aa5d203e75d9e16358b853f9702b84755313d0274074775257c1e2e821c36ede2cbd8c7
   languageName: node
   linkType: hard
 
@@ -4535,12 +4567,31 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana-program/compute-budget@npm:^0.11.0":
+  version: 0.11.0
+  resolution: "@solana-program/compute-budget@npm:0.11.0"
+  peerDependencies:
+    "@solana/kit": ^5.0
+  checksum: 10/7aabd69359df7da2633c9bee1aca9bced5c3df5d5126cb2a830fb285679f3269fe613f4664ccd3a2f37b3666e1f96cc887a594d75901ed5004c68c5f555224f8
+  languageName: node
+  linkType: hard
+
 "@solana-program/system@npm:^0.10.0":
   version: 0.10.0
   resolution: "@solana-program/system@npm:0.10.0"
   peerDependencies:
     "@solana/kit": ^5.0
   checksum: 10/f26304d3e7e178651b4d55f88261556f17720b82f70490fab7b6a575d4e34ded1744bf174e952b025d6e0b61e82b5496addd676eacebd37fc87cdf73ffc9a47b
+  languageName: node
+  linkType: hard
+
+"@solana-program/token-2022@npm:^0.6.1":
+  version: 0.6.1
+  resolution: "@solana-program/token-2022@npm:0.6.1"
+  peerDependencies:
+    "@solana/kit": ^5.0
+    "@solana/sysvars": ^5.0
+  checksum: 10/ed4c96a42b93351f4d50a04e14c1427ddf636d108ce9d4320d872530a8367a6acc36fca87ed5ccf029cdc57b67c6b75e5d7fc830b3a6e74dd4a994fda0820b0d
   languageName: node
   linkType: hard
 
@@ -4572,6 +4623,44 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/accounts@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/accounts@npm:6.10.0"
+  dependencies:
+    "@solana/addresses": "npm:6.10.0"
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/codecs-strings": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+    "@solana/rpc-spec": "npm:6.10.0"
+    "@solana/rpc-types": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/cf7a751ebcd4b37adc67f9c7d502fd4a697d2cbbfeea24b0e045d785f362b8fb81a37e401b2096864b38a4c31b4bea9ec69cc54fe3ccee5edc392336cb6d9607
+  languageName: node
+  linkType: hard
+
+"@solana/accounts@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/accounts@npm:8.5.0"
+  dependencies:
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-strings": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/rpc-spec": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/8f2791ac7a84b3e22bbf5a3283e7c5473b5d0e42460553d188bf324e1fe41ce49cf899883353d2b1a98be209826d5555a2a29359c007c658ffd462c719410be4
+  languageName: node
+  linkType: hard
+
 "@solana/addresses@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/addresses@npm:5.5.1"
@@ -4590,6 +4679,42 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/addresses@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/addresses@npm:6.10.0"
+  dependencies:
+    "@solana/assertions": "npm:6.10.0"
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/codecs-strings": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+    "@solana/nominal-types": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/9080dbaa052eb8692540c909556d74502eef5042f0980c9c9412b292fcea760a5e12f96411e39ace5733e24748d4e2882b49a6f5067ace8add7f80d7b14815f2
+  languageName: node
+  linkType: hard
+
+"@solana/addresses@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/addresses@npm:8.5.0"
+  dependencies:
+    "@solana/assertions": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-strings": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/nominal-types": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/ab893056d32473da4d6832e4e62f147a7d345cbbb8bea974f138ef6234cba718628ae57c9845ff3e832a9f7b5ce1551f7dfe9ab4b271c193bc263d8e9e98e63d
+  languageName: node
+  linkType: hard
+
 "@solana/assertions@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/assertions@npm:5.5.1"
@@ -4604,6 +4729,34 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/assertions@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/assertions@npm:6.10.0"
+  dependencies:
+    "@solana/errors": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/69550741ec9c8fa3d5ebcdd3222cfbd91c2c8d41fa5ccd4be88267b822f3ded48cfe0563fd1643f632f92b306dce769b370d0a321ca97b574983053701d54eef
+  languageName: node
+  linkType: hard
+
+"@solana/assertions@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/assertions@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/9d0ef5d81c12c70043637cc2ea840b1896e3be19f88f18744961fd07f3176f1a362f1cd7149eeae5fc9f7abdfd4da8e3d97c6d586fd93f7a832613884e8d52b1
+  languageName: node
+  linkType: hard
+
 "@solana/codecs-core@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/codecs-core@npm:5.5.1"
@@ -4615,6 +4768,34 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/cb54ca60d6db18bfc294d64df4bfbf19019508415b6b20c8777f296d06d13014d86fcd65d2e6084091e0b15d15117796942ecd0ffb4ad6b04ad7da94326a0aac
+  languageName: node
+  linkType: hard
+
+"@solana/codecs-core@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/codecs-core@npm:6.10.0"
+  dependencies:
+    "@solana/errors": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/c34087f9339305fa09ab9566cb5cda0dff17d69d75cc37558c711fcb56052bb45d81f171a30a9a68141b52dcd02be2f0033a7243dbb70a242a8476f1aabbd769
+  languageName: node
+  linkType: hard
+
+"@solana/codecs-core@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/codecs-core@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/f26414af1d940c4fbf95ff35f48abb05d070ef555d3bc57bb7b0448c068e04875008adf552ffea9b0e52a77ce271ab1ef91a5b70350350ec435379bb474144b0
   languageName: node
   linkType: hard
 
@@ -4634,6 +4815,38 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/codecs-data-structures@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/codecs-data-structures@npm:6.10.0"
+  dependencies:
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/codecs-numbers": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/e3338132ca7e490c932d2e2cb4a3e35f48f20979bbafbc1ea349a90d87e5f43d9dafe034e9e85d559df8bccddc6fb262d66d9e9436664df67bcf44b9108af50e
+  languageName: node
+  linkType: hard
+
+"@solana/codecs-data-structures@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/codecs-data-structures@npm:8.5.0"
+  dependencies:
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-numbers": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/0c7c378cb94cfbdc4fd004399389ca56e6b946fd805539996247ca23e16e083a0ff51db016f8768c8bdeb2ce40c67ef5605679f8fc3b86cdafac53d676af9b6f
+  languageName: node
+  linkType: hard
+
 "@solana/codecs-numbers@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/codecs-numbers@npm:5.5.1"
@@ -4646,6 +4859,36 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/0ed130b310c42d87c5ebde93537d84fd11d8ad78d138c4c67babe6e1ce616c0d34cbf747903e069e7d28646ceff382e988fdeda36a5039a3e4db0eaf0452809e
+  languageName: node
+  linkType: hard
+
+"@solana/codecs-numbers@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/codecs-numbers@npm:6.10.0"
+  dependencies:
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/d8fb14fe2b2c9701a6594a65d50b3cc463b0eededd81b2c5b0f15f619baf1a589e2fd1053d3fc4350ea9723f301e83ea2aaf363061c5380b4e00292350f43a5b
+  languageName: node
+  linkType: hard
+
+"@solana/codecs-numbers@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/codecs-numbers@npm:8.5.0"
+  dependencies:
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/d61b5ff716a9c3adbee912d4359db01a35d5995a82f58f570348ce2970bce56ed48fc80c5afaa3762861cb19ee819e844ea9374bd295b94aa525b4589232913a
   languageName: node
   linkType: hard
 
@@ -4668,6 +4911,44 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/codecs-strings@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/codecs-strings@npm:6.10.0"
+  dependencies:
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/codecs-numbers": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+  peerDependencies:
+    fastestsmallesttextencoderdecoder: ^1.0.22
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    fastestsmallesttextencoderdecoder:
+      optional: true
+    typescript:
+      optional: true
+  checksum: 10/b155c386c66a8ac7ff6d3037964a06243c9c3ac46ece5a4f3c5a20bdfa106f48d3e58d67249e3ddeadd65e818219557dda66f354e248d864c1a0c8c632430a18
+  languageName: node
+  linkType: hard
+
+"@solana/codecs-strings@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/codecs-strings@npm:8.5.0"
+  dependencies:
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-numbers": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+  peerDependencies:
+    fastestsmallesttextencoderdecoder: ^1.0.22
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    fastestsmallesttextencoderdecoder:
+      optional: true
+    typescript:
+      optional: true
+  checksum: 10/878a048b5e79141dc9e548907b5f33b23839de9f32b200c6f6b7dec2460a1a52d75171f0f5941ac5ba2f6d38eb8cb560a674f05a0908b7b52f4cf05b7375235c
+  languageName: node
+  linkType: hard
+
 "@solana/codecs@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/codecs@npm:5.5.1"
@@ -4683,6 +4964,25 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/988186858de995a8265c084a28e66275787e25f353c828c2ffba983026476300c4a3d1563a26cef324369f11ba5b1739ece418d1784d185979a7ab6b455b1603
+  languageName: node
+  linkType: hard
+
+"@solana/codecs@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/codecs@npm:8.5.0"
+  dependencies:
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-data-structures": "npm:8.5.0"
+    "@solana/codecs-numbers": "npm:8.5.0"
+    "@solana/codecs-strings": "npm:8.5.0"
+    "@solana/fixed-points": "npm:8.5.0"
+    "@solana/options": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/9447ac2e0d802e8f37f42155db783237e8f281db22f126246fc7e47c4a08662a166c8cd2fa9154e3e9a9bd40bd13f0febf0fac941a241f2ce8b616acf0c019f3
   languageName: node
   linkType: hard
 
@@ -4703,6 +5003,40 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/errors@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/errors@npm:6.10.0"
+  dependencies:
+    chalk: "npm:5.6.2"
+    commander: "npm:15.0.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  bin:
+    errors: bin/cli.mjs
+  checksum: 10/183721e373e8c05a9d8e81bddc69fb8dcdf00148f1848af83bc38add6a77a53d7ca03472c8ed8352274cabea940a6a9179f07e2de0cf40e3e591b2a03f0afc18
+  languageName: node
+  linkType: hard
+
+"@solana/errors@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/errors@npm:8.5.0"
+  dependencies:
+    chalk: "npm:5.6.2"
+    commander: "npm:15.0.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  bin:
+    errors: bin/cli.mjs
+  checksum: 10/0c8375456ab2149729f2a2d2392b62f7018898250c56bacfcba366614c75c1649e72b725b1410fa4ff0fc8c986e24c8fd2cd6356fe53f14be44e7886792b858e
+  languageName: node
+  linkType: hard
+
 "@solana/fast-stable-stringify@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/fast-stable-stringify@npm:5.5.1"
@@ -4715,6 +5049,48 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/fast-stable-stringify@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/fast-stable-stringify@npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/4ee2d40f29b87770e8adac7b620cb51f2febc3e32db81e800f39a1936af7f3e084553cf580ddad9c8f82374138689d40b699786922ba585f3cf4eaef4be21d87
+  languageName: node
+  linkType: hard
+
+"@solana/fixed-points@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/fixed-points@npm:6.10.0"
+  dependencies:
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/13cc8571da237814929418ade84d294c447f71fa49aad966913386871ab783addde32d6bb5cd785e8ddde3a79e4a28931af9a09f5da010410d4b57c2466f9831
+  languageName: node
+  linkType: hard
+
+"@solana/fixed-points@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/fixed-points@npm:8.5.0"
+  dependencies:
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/b46fee45243d776204c81ca2d1bb09b63a68474e335cac4ec63cd5c3cb435cdaf17bae5e51966160448597bdb3d936688ad6e230f140dcf741444b39cdc84bcc
+  languageName: node
+  linkType: hard
+
 "@solana/functional@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/functional@npm:5.5.1"
@@ -4724,6 +5100,30 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/f83328f64684ef775507e4c58e10d8fa762fe96adfaa4e264044e7e9e4321f15da995344e6441078898250d2e29f8d189266bacc129b93acc76d9ef9f37b820e
+  languageName: node
+  linkType: hard
+
+"@solana/functional@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/functional@npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/a455c0a6a16cd197816549a0c02b3c621aba3b1a57882551aa3569d5ea27300e11d325387bb5b15808ac12b888dd0e5f92916c8490b1a2ad77662e1a907a30db
+  languageName: node
+  linkType: hard
+
+"@solana/functional@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/functional@npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/cb248d1cb40d8f7863e0cf8611dc22b763be3c13daa893ae41f52f2c33153190b37f552af88c0a9f59daf483e30b32c11acebe941b882ff4a8d9014d8facba73
   languageName: node
   linkType: hard
 
@@ -4746,6 +5146,44 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/instruction-plans@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/instruction-plans@npm:6.10.0"
+  dependencies:
+    "@solana/errors": "npm:6.10.0"
+    "@solana/instructions": "npm:6.10.0"
+    "@solana/keys": "npm:6.10.0"
+    "@solana/promises": "npm:6.10.0"
+    "@solana/transaction-messages": "npm:6.10.0"
+    "@solana/transactions": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/93b1ea6423d9b3c89ce771c50236aa3f6e84f6f22c299285305c58dcd02a376960e662be75620df13d68f0cc05f8c30d8c8ade86c3bbb443f3c7174dfb01de55
+  languageName: node
+  linkType: hard
+
+"@solana/instruction-plans@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/instruction-plans@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+    "@solana/instructions": "npm:8.5.0"
+    "@solana/keys": "npm:8.5.0"
+    "@solana/promises": "npm:8.5.0"
+    "@solana/transaction-messages": "npm:8.5.0"
+    "@solana/transactions": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/a77ecd9612352ba456e2f8175e74e767d544d8cee8a94a031e24e708fb9579a26f66b213f52ea8375309e12c4feab4a03f262a9c4a003d2ac4607e4564e5d7d2
+  languageName: node
+  linkType: hard
+
 "@solana/instructions@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/instructions@npm:5.5.1"
@@ -4758,6 +5196,36 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/1de7990d121e9bf3487332ddb5ac120a2cd858fe39ef7aeff0b0930f1bfe98e153a515bd0e40c6febd99dca37a6bb4e9bd9ef0ec28e252e74992d859132cb8ea
+  languageName: node
+  linkType: hard
+
+"@solana/instructions@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/instructions@npm:6.10.0"
+  dependencies:
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/bbbc47d4dc92344bacecfeb9ca2a01819c5db7952096d57723634c7559e67cfc2b6f63eff76fcf90cfcf8c6889978721571855bddc7c2ebd03a05c6090edf95f
+  languageName: node
+  linkType: hard
+
+"@solana/instructions@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/instructions@npm:8.5.0"
+  dependencies:
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/72b228da0fe0802e712914f7a4a7eecb90f06cd1285729b493c82b55e2dfe0630dd806baaa4c7b806b1d098b22108fc6eb1accd97b27927ecea6614e21be2628
   languageName: node
   linkType: hard
 
@@ -4776,6 +5244,44 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/0ad24ee3710c69707e91d461e7aaf557bbfd362a005765a60ad37f0d13529fedb46fe9f2f70e9e569138aa63586e2f88787285f634f27d3ea0dee3c7b33227cf
+  languageName: node
+  linkType: hard
+
+"@solana/keys@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/keys@npm:6.10.0"
+  dependencies:
+    "@solana/assertions": "npm:6.10.0"
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/codecs-strings": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+    "@solana/nominal-types": "npm:6.10.0"
+    "@solana/promises": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/a0325c627c2d0e70b324e73ece8432a1e062dcbe1b3d7567f651d29022c9f114fc5f7a61fff0e5861aca28866e0ab9f2289bed8703b796c36381ba0fe26744a3
+  languageName: node
+  linkType: hard
+
+"@solana/keys@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/keys@npm:8.5.0"
+  dependencies:
+    "@solana/assertions": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-strings": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/nominal-types": "npm:8.5.0"
+    "@solana/promises": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/40051e2525d731ab3e73d8a09855fdde86f642a26c18365eb2854dd29ca055797d6b558e9c69b3d066e818c919617838dcf86aa8ce9e96fd2bd3e2589460a35f
   languageName: node
   linkType: hard
 
@@ -4814,6 +5320,46 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/kit@npm:^8.5.0":
+  version: 8.5.0
+  resolution: "@solana/kit@npm:8.5.0"
+  dependencies:
+    "@solana/accounts": "npm:8.5.0"
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/codecs": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/functional": "npm:8.5.0"
+    "@solana/instruction-plans": "npm:8.5.0"
+    "@solana/instructions": "npm:8.5.0"
+    "@solana/keys": "npm:8.5.0"
+    "@solana/offchain-messages": "npm:8.5.0"
+    "@solana/plugin-core": "npm:8.5.0"
+    "@solana/plugin-interfaces": "npm:8.5.0"
+    "@solana/program-client-core": "npm:8.5.0"
+    "@solana/programs": "npm:8.5.0"
+    "@solana/promises": "npm:8.5.0"
+    "@solana/rpc": "npm:8.5.0"
+    "@solana/rpc-api": "npm:8.5.0"
+    "@solana/rpc-parsed-types": "npm:8.5.0"
+    "@solana/rpc-spec-types": "npm:8.5.0"
+    "@solana/rpc-subscriptions": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+    "@solana/signers": "npm:8.5.0"
+    "@solana/subscribable": "npm:8.5.0"
+    "@solana/sysvars": "npm:8.5.0"
+    "@solana/transaction-confirmation": "npm:8.5.0"
+    "@solana/transaction-introspection": "npm:8.5.0"
+    "@solana/transaction-messages": "npm:8.5.0"
+    "@solana/transactions": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/adf23acf8e5950cd2e685e6dc84bd8b99b4e344b294d689eb4a6cb303a37de193867957da8d368d259ed4f56d9daa6b223fae89f9d155c37d6f982ab5b046e13
+  languageName: node
+  linkType: hard
+
 "@solana/nominal-types@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/nominal-types@npm:5.5.1"
@@ -4823,6 +5369,30 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/49ff6ca222d4a7e70e907756fd5c7a455a3d1ff9ed2450adf4e9df7472fbde656ea3c0b5b10259cbca6c629f373e31311aa916e21c13674bb83e2abfb3dd42e7
+  languageName: node
+  linkType: hard
+
+"@solana/nominal-types@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/nominal-types@npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/33be73bad1e8cfea7db52c6d6ca14933a58d521e81d7b1efce79d7064ae3bb03977bb0ab693f8973787dc059742ca7ca73f77c398b3a0e565cbb1da7a6891bb4
+  languageName: node
+  linkType: hard
+
+"@solana/nominal-types@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/nominal-types@npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/bc730a398bfbd128041794c216b57beb4c2b03fc9dd0617b3dbf7788573008f166e8d1d8e9b5743052ec0f35b47229e713ce7e7b132fdb30232a01be4fae060a
   languageName: node
   linkType: hard
 
@@ -4847,6 +5417,48 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/offchain-messages@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/offchain-messages@npm:6.10.0"
+  dependencies:
+    "@solana/addresses": "npm:6.10.0"
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/codecs-data-structures": "npm:6.10.0"
+    "@solana/codecs-numbers": "npm:6.10.0"
+    "@solana/codecs-strings": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+    "@solana/keys": "npm:6.10.0"
+    "@solana/nominal-types": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/afee5183c903f412f405d7713553590a8aab32935f3dd506dab9cc3f58f6e0cbc88eb3b04433e41955c414aa1e730b12218ee766815c5425650385f0ee3d9750
+  languageName: node
+  linkType: hard
+
+"@solana/offchain-messages@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/offchain-messages@npm:8.5.0"
+  dependencies:
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-data-structures": "npm:8.5.0"
+    "@solana/codecs-numbers": "npm:8.5.0"
+    "@solana/codecs-strings": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/keys": "npm:8.5.0"
+    "@solana/nominal-types": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/362c2719ecab01992f40c4ab3b9b6d4dd75968792b51ac3da6f731dfc584a2116dd68707f2d96db357901ad122bc8bd3aed83327433e7388909a65722c52a23b
+  languageName: node
+  linkType: hard
+
 "@solana/options@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/options@npm:5.5.1"
@@ -4865,6 +5477,24 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/options@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/options@npm:8.5.0"
+  dependencies:
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-data-structures": "npm:8.5.0"
+    "@solana/codecs-numbers": "npm:8.5.0"
+    "@solana/codecs-strings": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/7f7bb49c524972879d3a8f962e2d0ef1328b3aa7a72cb77c4f2eb6b3dea39b9099fb3b14a86fcdb95382995ec8ab7ae0e769f40473e0fda22f87a1a76bb96f7b
+  languageName: node
+  linkType: hard
+
 "@solana/plugin-core@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/plugin-core@npm:5.5.1"
@@ -4874,6 +5504,104 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/813c31b9c0d48c7c19c5d66e5c2ac0bfb7d85bb02d6562cf14d3acc731bf3e22f5755a4bc021c60a16c8f8d12098a6da24bd61feae1110469feeac5ff645c9e0
+  languageName: node
+  linkType: hard
+
+"@solana/plugin-core@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/plugin-core@npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/2c6eacba0bf3d35245077b5b1ebfa3a40ecaa038e45eabef238f9f4e4d69e83fb810f383839ae4383e9e356f4d3809505092c9ba0f25a9556752658ba0331d30
+  languageName: node
+  linkType: hard
+
+"@solana/plugin-interfaces@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/plugin-interfaces@npm:6.10.0"
+  dependencies:
+    "@solana/addresses": "npm:6.10.0"
+    "@solana/instruction-plans": "npm:6.10.0"
+    "@solana/keys": "npm:6.10.0"
+    "@solana/rpc-spec": "npm:6.10.0"
+    "@solana/rpc-subscriptions-spec": "npm:6.10.0"
+    "@solana/rpc-types": "npm:6.10.0"
+    "@solana/signers": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/547ffcd5d05028101fa6bc99cd6679093ab6de67b33526a9e50a7d506c0836da65fa050ee023e6aea5d635c89882b0ef9f96fb43160437d84c8e4ac281261b5d
+  languageName: node
+  linkType: hard
+
+"@solana/plugin-interfaces@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/plugin-interfaces@npm:8.5.0"
+  dependencies:
+    "@solana/accounts": "npm:8.5.0"
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/instruction-plans": "npm:8.5.0"
+    "@solana/keys": "npm:8.5.0"
+    "@solana/rpc-spec": "npm:8.5.0"
+    "@solana/rpc-subscriptions-spec": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+    "@solana/signers": "npm:8.5.0"
+    "@solana/transactions": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/45ae5bb320e69df6a39a2cf3c24a8e0e7a6c6deb0a6690c48d57833b16ed9214f4bf5c1f260bad18ff2212fdb80fb47ebfe483d86f985d15cb54068abb7aeef9
+  languageName: node
+  linkType: hard
+
+"@solana/program-client-core@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/program-client-core@npm:8.5.0"
+  dependencies:
+    "@solana/accounts": "npm:8.5.0"
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/instruction-plans": "npm:8.5.0"
+    "@solana/instructions": "npm:8.5.0"
+    "@solana/plugin-interfaces": "npm:8.5.0"
+    "@solana/rpc-api": "npm:8.5.0"
+    "@solana/signers": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/1f7910ffeaad4cbf58b8e71465982455230276dcad658fddd1fdc884afe360d2575d4f2eb5185aee1ec78c6b4b442294684ef7e1c32d678755a65172862723d3
+  languageName: node
+  linkType: hard
+
+"@solana/program-client-core@npm:^6.1.0":
+  version: 6.10.0
+  resolution: "@solana/program-client-core@npm:6.10.0"
+  dependencies:
+    "@solana/accounts": "npm:6.10.0"
+    "@solana/addresses": "npm:6.10.0"
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+    "@solana/instruction-plans": "npm:6.10.0"
+    "@solana/instructions": "npm:6.10.0"
+    "@solana/plugin-interfaces": "npm:6.10.0"
+    "@solana/rpc-api": "npm:6.10.0"
+    "@solana/signers": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/5bf43eb6a7ab068cba15c3e6d006fbbc922944ee27ab85dd1a38b2e2e95fdb0486671ae7801e2844fa1769177b31d677e83f195c04a4209a8481936315ae54c5
   languageName: node
   linkType: hard
 
@@ -4892,6 +5620,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/programs@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/programs@npm:8.5.0"
+  dependencies:
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/1b15afe71a7fa0c8c23321b098d01f4727020fca578f7127ea946955274021f5b3d3774e1c7111f7a92a13b62848c6f187ef51c530aa4d1ab5b12bd1c62c1c12
+  languageName: node
+  linkType: hard
+
 "@solana/promises@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/promises@npm:5.5.1"
@@ -4901,6 +5644,30 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/f35057fa40885596688e4762260e8835ac22945e8978d99ee7ef448d412494922ec4f032c4befd3d8a46c0ea6ee1e515bae01c971ca3efd0fd1f840dac01a66b
+  languageName: node
+  linkType: hard
+
+"@solana/promises@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/promises@npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/e6febfc9f73c23c26d746330aed02e3f872410cae224f31382dc5739ca5c99b572503c3c36c3c1ce3ee29160f767a728c65a670bfa0161f4516f2e626022b0e6
+  languageName: node
+  linkType: hard
+
+"@solana/promises@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/promises@npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/dfa73f0814370bf6670503c3bb9ad1e36f70d8bd125934007e99f5484cd9106ffdf72cac14012d154168023fa86cda594ce00b9170e74cbb2bacdf2fb6414b91
   languageName: node
   linkType: hard
 
@@ -4928,6 +5695,54 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/rpc-api@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/rpc-api@npm:6.10.0"
+  dependencies:
+    "@solana/addresses": "npm:6.10.0"
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/codecs-strings": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+    "@solana/keys": "npm:6.10.0"
+    "@solana/rpc-parsed-types": "npm:6.10.0"
+    "@solana/rpc-spec": "npm:6.10.0"
+    "@solana/rpc-transformers": "npm:6.10.0"
+    "@solana/rpc-types": "npm:6.10.0"
+    "@solana/transaction-messages": "npm:6.10.0"
+    "@solana/transactions": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/cc79c801a85ac693269789f2d00aa5239b4e32ee190d28d91b84055868b885a818dd332e17bde7fec1fe6f33c5a8fb84a1b311a69653f9b20f54879b7707ff07
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-api@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc-api@npm:8.5.0"
+  dependencies:
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-strings": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/keys": "npm:8.5.0"
+    "@solana/rpc-parsed-types": "npm:8.5.0"
+    "@solana/rpc-spec": "npm:8.5.0"
+    "@solana/rpc-transformers": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+    "@solana/transaction-messages": "npm:8.5.0"
+    "@solana/transactions": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/da8260a586db60b3d11ca8911cbae7d0c4d95c3ed4f47007c292c75cb168c2a4f32b0f98693765eec4e9d40bcfc0f87a039fc961e33262d3c4b4e302c104197e
+  languageName: node
+  linkType: hard
+
 "@solana/rpc-parsed-types@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/rpc-parsed-types@npm:5.5.1"
@@ -4937,6 +5752,30 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/ea23e549a23c5c36b94f06c784ac6b02ae5a853c8cb3410c4286816855c33d14cecc2c4cc820aeaa0bddfa210bcc42fb5c61f7945b82a84f22074e4faa334469
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-parsed-types@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/rpc-parsed-types@npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/45051f9f51a805722975a44983652c7d35124878326cdfe9fe67108c5015fe94248fbf9a76990dea3e389b334565cc6f97a95425cc3f930a275a1a91799d2ec5
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-parsed-types@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc-parsed-types@npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/7e438d2f90a4de3ab568eeea803573dfb89654f77bb9b14e1b5b5b1ecb9105dc48c9c5b361bbe3122828219f230d2575d397c80ba54c0b35a0c5bcabae1d9e4d
   languageName: node
   linkType: hard
 
@@ -4952,6 +5791,32 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/rpc-spec-types@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/rpc-spec-types@npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/cfa85482021cd7c8311fd0f4ec7c10ba2fba04d3bf919727e809c9c6cd4d76d1716c6d884f937f423862a569c39bfead6fd42324a247d8dbb8f9ec4d24da93c4
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-spec-types@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc-spec-types@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/47789337fb26f67ca6f0e7f8c5802bdec2df931c3e9a1c7b3181f46593539c86446e10beccf260db66579320c0c6b62f950f7a974b528af6b020f22c4736b5e2
+  languageName: node
+  linkType: hard
+
 "@solana/rpc-spec@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/rpc-spec@npm:5.5.1"
@@ -4964,6 +5829,38 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/55a5090b249cc11a3a8919e88a111d02202c490a0de5982c04f76aa0f0c57156f0102994afd9a1946ebb1656a07a657c18616a98ad993149d9a51b1fdcdfa21b
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-spec@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/rpc-spec@npm:6.10.0"
+  dependencies:
+    "@solana/errors": "npm:6.10.0"
+    "@solana/rpc-spec-types": "npm:6.10.0"
+    "@solana/subscribable": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/34ffa18652208befd05811a68c9f6a295c00216b8eafd79141ba765e97bf86976394f2949123a77832dd34e629295801f535a396966ffd8a8acc90dac1be51f4
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-spec@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc-spec@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+    "@solana/rpc-spec-types": "npm:8.5.0"
+    "@solana/subscribable": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/cbfd700ec409db7df3f079e5ed065f889350572a1e29da702cdd6161cbbb67900634ab041c413f814b188fd44bc3a7a443ca617ff657e696d05c6f4b57db12fa
   languageName: node
   linkType: hard
 
@@ -4987,6 +5884,26 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/rpc-subscriptions-api@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc-subscriptions-api@npm:8.5.0"
+  dependencies:
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/keys": "npm:8.5.0"
+    "@solana/rpc-subscriptions-spec": "npm:8.5.0"
+    "@solana/rpc-transformers": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+    "@solana/transaction-messages": "npm:8.5.0"
+    "@solana/transactions": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/85a976fceb72e3b9148a7ab67e1e6507e46c86abe747f6a1f2ce847c525ff34b3e1c1657fe9759070a45600b2bfe25bdd4cc82953c888672fb1e13b7195c2c59
+  languageName: node
+  linkType: hard
+
 "@solana/rpc-subscriptions-channel-websocket@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/rpc-subscriptions-channel-websocket@npm:5.5.1"
@@ -5005,6 +5922,24 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/rpc-subscriptions-channel-websocket@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc-subscriptions-channel-websocket@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+    "@solana/functional": "npm:8.5.0"
+    "@solana/rpc-subscriptions-spec": "npm:8.5.0"
+    "@solana/subscribable": "npm:8.5.0"
+    ws: "npm:^8.21.3"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/633e1d6696c458bd60ac4a7898e1326fb9651fe66d3af8186d0a0f3e4930206e9afc968d41b10b016001475930c38b222451debf0795318db8b7bed31942dda3
+  languageName: node
+  linkType: hard
+
 "@solana/rpc-subscriptions-spec@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/rpc-subscriptions-spec@npm:5.5.1"
@@ -5019,6 +5954,40 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/c0defd70a9d228f9277a19d87cd60f6a430d83298f5422155d5c198d41dd6d033005f79b7b8f1037f09c9ddd87c559f314e5f4f6fd1fac3406966ff30cbe6c60
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-subscriptions-spec@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/rpc-subscriptions-spec@npm:6.10.0"
+  dependencies:
+    "@solana/errors": "npm:6.10.0"
+    "@solana/promises": "npm:6.10.0"
+    "@solana/rpc-spec-types": "npm:6.10.0"
+    "@solana/subscribable": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/b4a315958afba72cce87a16214e2405c8dd625244fc3e34b9e75dfc77813d0b97dce7be02dc47a55ee8d554518ea593ec74d4e69d3f999c9d9abb24519e89ca9
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-subscriptions-spec@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc-subscriptions-spec@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+    "@solana/promises": "npm:8.5.0"
+    "@solana/rpc-spec-types": "npm:8.5.0"
+    "@solana/subscribable": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/46d63f0e8f47831589751b588089827cd0b744f634411692d31d7a0f87a54eb30ad14a46f525410ab20366bc96caa482a55fcea318c23ffbebc24b7d5e363146
   languageName: node
   linkType: hard
 
@@ -5046,6 +6015,30 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/rpc-subscriptions@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc-subscriptions@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+    "@solana/fast-stable-stringify": "npm:8.5.0"
+    "@solana/functional": "npm:8.5.0"
+    "@solana/promises": "npm:8.5.0"
+    "@solana/rpc-spec-types": "npm:8.5.0"
+    "@solana/rpc-subscriptions-api": "npm:8.5.0"
+    "@solana/rpc-subscriptions-channel-websocket": "npm:8.5.0"
+    "@solana/rpc-subscriptions-spec": "npm:8.5.0"
+    "@solana/rpc-transformers": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+    "@solana/subscribable": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/49f2b6979d84d272c0b4407bf8fb07182d49934293eebbfb038465e2b9c4215f6e7afd3756707102c5b84ad1236429fa7cc359a28694cde8b37ee747296d2ece
+  languageName: node
+  linkType: hard
+
 "@solana/rpc-transformers@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/rpc-transformers@npm:5.5.1"
@@ -5061,6 +6054,42 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/ad89b40b5a0ef1e903d89598b995b81d49783c007ea12bb78b770e6136d6366c11c45dded4ad295c8bffab95031296995c02eef8950f051524eb5770a70d8f9a
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-transformers@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/rpc-transformers@npm:6.10.0"
+  dependencies:
+    "@solana/errors": "npm:6.10.0"
+    "@solana/functional": "npm:6.10.0"
+    "@solana/nominal-types": "npm:6.10.0"
+    "@solana/rpc-spec-types": "npm:6.10.0"
+    "@solana/rpc-types": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/367657650a6f48e52e5bd349f79fef1c001f0d71fc44656f350eb8ecc3f3c259fda2f51be0c00357d0e5d85bab38bc9d0b09c3a571d698850239ae07b0235e9a
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-transformers@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc-transformers@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+    "@solana/functional": "npm:8.5.0"
+    "@solana/nominal-types": "npm:8.5.0"
+    "@solana/rpc-spec-types": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/241eddaf85e0b905213c43aad744dc77005e2545b87c6cfd866ecf28648f1556c314a6e013f954cc30dd5098bbf1bb968258e006b5a960c55b9817796fa9ba8a
   languageName: node
   linkType: hard
 
@@ -5081,6 +6110,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/rpc-transport-http@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc-transport-http@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+    "@solana/rpc-spec": "npm:8.5.0"
+    "@solana/rpc-spec-types": "npm:8.5.0"
+    undici-types: "npm:^8.11.2"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/2ae505198a66454c6e8b708cf8001fb33313fea6f9e99537ace2519dd5d3796181777d36750192e671c0bc4ed67127dc7af468d543eb5bab79e9110629d210ac
+  languageName: node
+  linkType: hard
+
 "@solana/rpc-types@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/rpc-types@npm:5.5.1"
@@ -5097,6 +6143,46 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/44b9503362a177fefdf6f4afac5be11599e5937c7ee87d0cf2254a6fc6624a4a6132af49fb37b42507b863cbb5428b0a2969eb732532f2075aa67a10ab372793
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-types@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/rpc-types@npm:6.10.0"
+  dependencies:
+    "@solana/addresses": "npm:6.10.0"
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/codecs-numbers": "npm:6.10.0"
+    "@solana/codecs-strings": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+    "@solana/fixed-points": "npm:6.10.0"
+    "@solana/nominal-types": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/b1a689a40a7bc67c3689a2ce5dc00f016a383355e72529cea4e59b2e188dfb48e9174fa790a13c256d093fce2d038fcfc40287476e8e713c541c398da698ddbe
+  languageName: node
+  linkType: hard
+
+"@solana/rpc-types@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc-types@npm:8.5.0"
+  dependencies:
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-numbers": "npm:8.5.0"
+    "@solana/codecs-strings": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/fixed-points": "npm:8.5.0"
+    "@solana/nominal-types": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/be993e5113e2a798314dd06f1829079c26d28564112e45ac6a9134a557d64009ac79fe085e34e9eff3b3922bc839712c8a6a2519d0f0d36d5c55d5024c234cd4
   languageName: node
   linkType: hard
 
@@ -5122,6 +6208,28 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/rpc@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/rpc@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+    "@solana/fast-stable-stringify": "npm:8.5.0"
+    "@solana/functional": "npm:8.5.0"
+    "@solana/rpc-api": "npm:8.5.0"
+    "@solana/rpc-spec": "npm:8.5.0"
+    "@solana/rpc-spec-types": "npm:8.5.0"
+    "@solana/rpc-transformers": "npm:8.5.0"
+    "@solana/rpc-transport-http": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/f0a7eb161cfd69e8a53f31c549cc5dc106ee9cf0f3c1c2ebbdb1f82581827e9b6a01f14e5d95481d25dcfa200e6a5492a92554379b21d66879de4427617c1741
+  languageName: node
+  linkType: hard
+
 "@solana/signers@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/signers@npm:5.5.1"
@@ -5144,6 +6252,50 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/signers@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/signers@npm:6.10.0"
+  dependencies:
+    "@solana/addresses": "npm:6.10.0"
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+    "@solana/instructions": "npm:6.10.0"
+    "@solana/keys": "npm:6.10.0"
+    "@solana/nominal-types": "npm:6.10.0"
+    "@solana/offchain-messages": "npm:6.10.0"
+    "@solana/transaction-messages": "npm:6.10.0"
+    "@solana/transactions": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/693a0e012c338384773bb3375edda9f114ed2ee10536b918b85f2521a0613f7c3836313b0a26158244a906da43960e2e30fd57980cb58599b5f207bb501a80d8
+  languageName: node
+  linkType: hard
+
+"@solana/signers@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/signers@npm:8.5.0"
+  dependencies:
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/instructions": "npm:8.5.0"
+    "@solana/keys": "npm:8.5.0"
+    "@solana/nominal-types": "npm:8.5.0"
+    "@solana/offchain-messages": "npm:8.5.0"
+    "@solana/transaction-messages": "npm:8.5.0"
+    "@solana/transactions": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/9fcf393d8e735f26a146274f64a407951a9513f6c2105b0377a51e3fecd497da92ce836eccb405644aa126c7e6c638a27803103597d1a79fa2648ae07ac171c0
+  languageName: node
+  linkType: hard
+
 "@solana/subscribable@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/subscribable@npm:5.5.1"
@@ -5155,6 +6307,36 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/412eb11cb9dba1218fefdfbaeb3464efdbe58628fa57f6b0b4747adcdae8140da5623dc687d1a9fe206d402eee4ffc6152f0d987f3eed8a39f3be56aa54bed32
+  languageName: node
+  linkType: hard
+
+"@solana/subscribable@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/subscribable@npm:6.10.0"
+  dependencies:
+    "@solana/errors": "npm:6.10.0"
+    "@solana/promises": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/5a1b83d0bdd1e516ba440fbddab3ae308ff917326650ca6dc18ef956db477f2ebe558a80458aacdd94b37a960e4021d3cb0052c7d4e7b0aeb90b0ef81dee2255
+  languageName: node
+  linkType: hard
+
+"@solana/subscribable@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/subscribable@npm:8.5.0"
+  dependencies:
+    "@solana/errors": "npm:8.5.0"
+    "@solana/promises": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/6f97dcaad2f9d2e457513dc19f9aed0bedf99f3249db73d2b2636a78bfde5074938d52c4ffb9918fd23a9d69c407094bf8d41c367703ce12736d84db922dc20e
   languageName: node
   linkType: hard
 
@@ -5172,6 +6354,25 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/eca4894e5d0ee0e1a2b2fdf8fa79c5abbd043f2072f8ae06c3856a5c9b572a28aec9885222e91fad79da48a927b2324cfe23f2caee69f26fe900b824954040aa
+  languageName: node
+  linkType: hard
+
+"@solana/sysvars@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/sysvars@npm:8.5.0"
+  dependencies:
+    "@solana/accounts": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-data-structures": "npm:8.5.0"
+    "@solana/codecs-numbers": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/d47f8cbfe41ff052215dde2e908687b7a352c9ade75ca94ae9e8dcbffda4f1f7c58c374aa9ed30e6319783ddd9c4d4cc9a7bab32d70f79b0a8241e53313759fa
   languageName: node
   linkType: hard
 
@@ -5198,6 +6399,50 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@solana/transaction-confirmation@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/transaction-confirmation@npm:8.5.0"
+  dependencies:
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/codecs-strings": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/keys": "npm:8.5.0"
+    "@solana/promises": "npm:8.5.0"
+    "@solana/rpc": "npm:8.5.0"
+    "@solana/rpc-subscriptions": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+    "@solana/transaction-messages": "npm:8.5.0"
+    "@solana/transactions": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/55e31984450b2721e36303fba0e127ed991641df76d97cd502696efd4038ebb25646cddb19dc2d6a998f7fd442dc00000d99d7f19a6ff90d9b24db8cc2e5b043
+  languageName: node
+  linkType: hard
+
+"@solana/transaction-introspection@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/transaction-introspection@npm:8.5.0"
+  dependencies:
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-strings": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/instructions": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+    "@solana/transaction-messages": "npm:8.5.0"
+    "@solana/transactions": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/e23a49824aa2f071234e20603c78636bf65467f93142dbd623d7821321ad40add4a83740792ca375d6de749785c4bf53c37ea3529b589b3faca831c23594a0d0
+  languageName: node
+  linkType: hard
+
 "@solana/transaction-messages@npm:5.5.1":
   version: 5.5.1
   resolution: "@solana/transaction-messages@npm:5.5.1"
@@ -5217,6 +6462,50 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/07c1a7d2386a63d908adc1d231d62867ae8685dc8c43561f3d9f7a022e3080d5e14c107baf437cb2e2126dbbc0e260711cf5426097f2e7769a3bed4ae92e897e
+  languageName: node
+  linkType: hard
+
+"@solana/transaction-messages@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/transaction-messages@npm:6.10.0"
+  dependencies:
+    "@solana/addresses": "npm:6.10.0"
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/codecs-data-structures": "npm:6.10.0"
+    "@solana/codecs-numbers": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+    "@solana/functional": "npm:6.10.0"
+    "@solana/instructions": "npm:6.10.0"
+    "@solana/nominal-types": "npm:6.10.0"
+    "@solana/rpc-types": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/cd71514470db3738205684fbb4fe7ae9560b8e94e6b14f9d06311197726b29106ed6380a79e84b77f82a8bdf546bb3d543fb376f7d6e92fc72416544bbb59c21
+  languageName: node
+  linkType: hard
+
+"@solana/transaction-messages@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/transaction-messages@npm:8.5.0"
+  dependencies:
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-data-structures": "npm:8.5.0"
+    "@solana/codecs-numbers": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/functional": "npm:8.5.0"
+    "@solana/instructions": "npm:8.5.0"
+    "@solana/nominal-types": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/c4b6b2c80d7f22cd6469847ce1afd79c1c3bb856514cce6396f5498b38f9d6027c3706ce8c8b6ea5e2a450f994cedeafa36f0f1a5911d4a26be08a5b4f81d12e
   languageName: node
   linkType: hard
 
@@ -5242,6 +6531,56 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/37dfbcd0f234b97a37823f2096694322428a0dbbe96d72c8940d2758928d56859d0a744e53b1a905b9aa8665850636d7155c344e09bbfd4e4f395fcb5b55cc29
+  languageName: node
+  linkType: hard
+
+"@solana/transactions@npm:6.10.0":
+  version: 6.10.0
+  resolution: "@solana/transactions@npm:6.10.0"
+  dependencies:
+    "@solana/addresses": "npm:6.10.0"
+    "@solana/codecs-core": "npm:6.10.0"
+    "@solana/codecs-data-structures": "npm:6.10.0"
+    "@solana/codecs-numbers": "npm:6.10.0"
+    "@solana/codecs-strings": "npm:6.10.0"
+    "@solana/errors": "npm:6.10.0"
+    "@solana/functional": "npm:6.10.0"
+    "@solana/instructions": "npm:6.10.0"
+    "@solana/keys": "npm:6.10.0"
+    "@solana/nominal-types": "npm:6.10.0"
+    "@solana/rpc-types": "npm:6.10.0"
+    "@solana/transaction-messages": "npm:6.10.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/103899dbb97937e94a9b918d8ec16ab57b7eb4adc11c349b20210af351cf41047fa681f6a1f256d185889f933d0d2fc5d6d93bc07179939f903e993044c7796e
+  languageName: node
+  linkType: hard
+
+"@solana/transactions@npm:8.5.0":
+  version: 8.5.0
+  resolution: "@solana/transactions@npm:8.5.0"
+  dependencies:
+    "@solana/addresses": "npm:8.5.0"
+    "@solana/codecs-core": "npm:8.5.0"
+    "@solana/codecs-data-structures": "npm:8.5.0"
+    "@solana/codecs-numbers": "npm:8.5.0"
+    "@solana/codecs-strings": "npm:8.5.0"
+    "@solana/errors": "npm:8.5.0"
+    "@solana/functional": "npm:8.5.0"
+    "@solana/instructions": "npm:8.5.0"
+    "@solana/keys": "npm:8.5.0"
+    "@solana/nominal-types": "npm:8.5.0"
+    "@solana/rpc-types": "npm:8.5.0"
+    "@solana/transaction-messages": "npm:8.5.0"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/7e1cd88c95a296e337ecd6963863b7306f811b0481fdb013d9b63a89accdd6e9cf92f4860bcf95379e5ed50a99ea6868cd4d82a2e8da8e07386e6946a5d5982d
   languageName: node
   linkType: hard
 
@@ -7025,6 +8364,59 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@x402/core@npm:^2.28.0, @x402/core@npm:~2.28.0":
+  version: 2.28.0
+  resolution: "@x402/core@npm:2.28.0"
+  dependencies:
+    zod: "npm:^3.24.2"
+  checksum: 10/c342806ac250471975308db527beed2186d6085fedcc0d3ef11dcbf498304af48501f740235eaefd6f1c7b8bb69dd676e54984cb8f18842d801b1a9b3072bf15
+  languageName: node
+  linkType: hard
+
+"@x402/evm@npm:^2.28.0":
+  version: 2.28.0
+  resolution: "@x402/evm@npm:2.28.0"
+  dependencies:
+    "@x402/core": "npm:~2.28.0"
+    viem: "npm:^2.48.11"
+    zod: "npm:^3.24.2"
+  checksum: 10/f78d12c5c40c89acc4a2a3d8f82daf3c3abb0bd8f73463a0c35f4a5695450b1e3695d9ae7f1a4ada4d8b1b7e7f9fa714817ecf0383399e2bec53635a437361ef
+  languageName: node
+  linkType: hard
+
+"@x402/extensions@npm:^2.28.0":
+  version: 2.28.0
+  resolution: "@x402/extensions@npm:2.28.0"
+  dependencies:
+    "@noble/curves": "npm:^1.9.0"
+    "@scure/base": "npm:^1.2.6"
+    "@signinwithethereum/siwe": "npm:^4.1.0"
+    "@x402/core": "npm:~2.28.0"
+    ajv: "npm:^8.17.1"
+    jose: "npm:^5.9.6"
+    tweetnacl: "npm:^1.0.3"
+    viem: "npm:^2.48.11"
+    zod: "npm:^3.24.2"
+  checksum: 10/f2a87907d96d5c92033f5203a1fe0d80354e694ab964d102ea1548833894f74885ef1379c83bf8b1f646a3c848a7e24556bf213ecb2a63b40e49d16ad51b1441
+  languageName: node
+  linkType: hard
+
+"@x402/svm@npm:^2.28.0":
+  version: 2.28.0
+  resolution: "@x402/svm@npm:2.28.0"
+  dependencies:
+    "@noble/hashes": "npm:^1.8.0"
+    "@solana-program/compute-budget": "npm:^0.11.0"
+    "@solana-program/token": "npm:^0.9.0"
+    "@solana-program/token-2022": "npm:^0.6.1"
+    "@solana/program-client-core": "npm:^6.1.0"
+    "@x402/core": "npm:~2.28.0"
+  peerDependencies:
+    "@solana/kit": ">=5.1.0"
+  checksum: 10/af416dcd46581ead1f2d90fb1078aa2378e65d9b243deebe856b40a1ad176df73bc0606dacbe4d7bfe96beff15b06ab5967067de0b56bee5da9800387afe3092
+  languageName: node
+  linkType: hard
+
 "@yarnpkg/parsers@npm:^3.0.0":
   version: 3.1.0
   resolution: "@yarnpkg/parsers@npm:3.1.0"
@@ -7236,6 +8628,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"ajv@npm:^8.17.1":
+  version: 8.20.0
+  resolution: "ajv@npm:8.20.0"
+  dependencies:
+    fast-deep-equal: "npm:^3.1.3"
+    fast-uri: "npm:^3.0.1"
+    json-schema-traverse: "npm:^1.0.0"
+    require-from-string: "npm:^2.0.2"
+  checksum: 10/5ce59c0537f4c2aca9a758b412659ec70acb4d5dde971c10ecf21d2e3d799f99acdb4a08e1f5fb2e067c8542930398aae793bb996bb07d3feb81dae22fe2ada9
+  languageName: node
+  linkType: hard
+
 "ansi-colors@npm:^4.1.1":
   version: 4.1.3
   resolution: "ansi-colors@npm:4.1.3"
@@ -7319,6 +8723,13 @@ __metadata:
     normalize-path: "npm:^3.0.0"
     picomatch: "npm:^2.0.4"
   checksum: 10/3e044fd6d1d26545f235a9fe4d7a534e2029d8e59fa7fd9f2a6eb21230f6b5380ea1eaf55136e60cbf8e613544b3b766e7a6fa2102e2a3a117505466e3025dc2
+  languageName: node
+  linkType: hard
+
+"apg-js@npm:^4.4.0":
+  version: 4.4.0
+  resolution: "apg-js@npm:4.4.0"
+  checksum: 10/425f19096026742f5f156f26542b68f55602aa60f0c4ae2d72a0a888cf15fe9622223191202262dd8979d76a6125de9d8fd164d56c95fb113f49099f405eb08c
   languageName: node
   linkType: hard
 
@@ -8448,17 +9859,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"commander@npm:15.0.0, commander@npm:^15.0.0":
+  version: 15.0.0
+  resolution: "commander@npm:15.0.0"
+  checksum: 10/a5dab1f5c3f1bf2ea19e8089f650f7fb65c3ed88e13ddde62e490d34b20057bcb2cd3de5b6ddc8aae93286083f8256ca0b812df842f574cbebe0e40f5b2f98f7
+  languageName: node
+  linkType: hard
+
 "commander@npm:^10.0.0":
   version: 10.0.1
   resolution: "commander@npm:10.0.1"
   checksum: 10/8799faa84a30da985802e661cc9856adfaee324d4b138413013ef7f087e8d7924b144c30a1f1405475f0909f467665cd9e1ce13270a2f41b141dab0b7a58f3fb
-  languageName: node
-  linkType: hard
-
-"commander@npm:^15.0.0":
-  version: 15.0.0
-  resolution: "commander@npm:15.0.0"
-  checksum: 10/a5dab1f5c3f1bf2ea19e8089f650f7fb65c3ed88e13ddde62e490d34b20057bcb2cd3de5b6ddc8aae93286083f8256ca0b812df842f574cbebe0e40f5b2f98f7
   languageName: node
   linkType: hard
 
@@ -10346,6 +11757,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"fast-uri@npm:^3.0.1":
+  version: 3.1.8
+  resolution: "fast-uri@npm:3.1.8"
+  checksum: 10/d3dfa29fd2e5fa2371833699f3f78c975b79f65e52e0ce37604db10dffb85b5b448b5075e93453272cb95fb1c6a759495164e60649ffd69e59ec43f20d44f791
+  languageName: node
+  linkType: hard
+
 "fastest-levenshtein@npm:^1.0.16":
   version: 1.0.16
   resolution: "fastest-levenshtein@npm:1.0.16"
@@ -12157,6 +13575,13 @@ __metadata:
   version: 5.9.6
   resolution: "jose@npm:5.9.6"
   checksum: 10/3ebbda9f6a96d493944f2720bf4436347884666cd87b7087a61cff12a3b540fe6fd743b5eb8defe7bc2a45aa58992ae6687da78797d91fc4e3e5e8588aa98c7d
+  languageName: node
+  linkType: hard
+
+"jose@npm:^5.9.6":
+  version: 5.10.0
+  resolution: "jose@npm:5.10.0"
+  checksum: 10/03881d1dfb390dcf50926402edcfe233bf557b5a77321fcb1bdb53453bc1cdd26d2d0a9ab28c7445cbb826881f84fdf5074179700f10c2711ccb9880f51065d7
   languageName: node
   linkType: hard
 
@@ -14350,6 +15775,27 @@ __metadata:
     typescript:
       optional: true
   checksum: 10/8284acc81f560a5c1960f7c43fd18df70b3bc63840a5af178cb22b1ccd97e0fa47755a5df3e4b340ab91ac9248f876d3c28096f929e404c0adf17af6ad3cf683
+  languageName: node
+  linkType: hard
+
+"ox@npm:0.14.56":
+  version: 0.14.56
+  resolution: "ox@npm:0.14.56"
+  dependencies:
+    "@adraffy/ens-normalize": "npm:^1.11.0"
+    "@noble/ciphers": "npm:^1.3.0"
+    "@noble/curves": "npm:1.9.1"
+    "@noble/hashes": "npm:^1.8.0"
+    "@scure/bip32": "npm:^1.7.0"
+    "@scure/bip39": "npm:^1.6.0"
+    abitype: "npm:^1.2.3"
+    eventemitter3: "npm:5.0.1"
+  peerDependencies:
+    typescript: ">=5.4.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/d074f16946a62dca84b5d7882ead7a199c418e0b53f81b235048c78a0e6f15babd9b116a4972cc94518817a71d7be293c1371b4c3a744b862432dfb42264f9d5
   languageName: node
   linkType: hard
 
@@ -17162,6 +18608,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"tweetnacl@npm:^1.0.3":
+  version: 1.0.3
+  resolution: "tweetnacl@npm:1.0.3"
+  checksum: 10/ca122c2f86631f3c0f6d28efb44af2a301d4a557a62a3e2460286b08e97567b258c2212e4ad1cfa22bd6a57edcdc54ba76ebe946847450ab0999e6d48ccae332
+  languageName: node
+  linkType: hard
+
 "type-check@npm:^0.4.0, type-check@npm:~0.4.0":
   version: 0.4.0
   resolution: "type-check@npm:0.4.0"
@@ -17469,6 +18922,13 @@ __metadata:
   version: 7.29.0
   resolution: "undici-types@npm:7.29.0"
   checksum: 10/da70d58dbd44ad79771c1bba6e311c790bd7e663c42f66fa7b793822f8f3fe238b91f1448e60ee9079ba9237ad92575681a35707e0e60562c902debdabc51824
+  languageName: node
+  linkType: hard
+
+"undici-types@npm:^8.11.2":
+  version: 8.12.2
+  resolution: "undici-types@npm:8.12.2"
+  checksum: 10/8a9e305768ee378f48a62ea1f122509b8d0aa7ad51462eb677223da632ca781829dc3683a7aeed8d191f3d07a82d4449a1146036b1f3f9296557adecb1799702
   languageName: node
   linkType: hard
 
@@ -17985,6 +19445,27 @@ __metadata:
   languageName: node
   linkType: hard
 
+"viem@npm:^2.48.11":
+  version: 2.57.7
+  resolution: "viem@npm:2.57.7"
+  dependencies:
+    "@noble/curves": "npm:1.9.1"
+    "@noble/hashes": "npm:1.8.0"
+    "@scure/bip32": "npm:1.7.0"
+    "@scure/bip39": "npm:1.6.0"
+    abitype: "npm:1.2.3"
+    isows: "npm:1.0.7"
+    ox: "npm:0.14.56"
+    ws: "npm:8.21.0"
+  peerDependencies:
+    typescript: ">=5.0.4"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/8df74bd79dc556c266b082b885a5b11952424389cb6c0fb8c468f052e5ed10ff642bfbf4ee00fa8ba634b7c469080b7bfefaf85b1b392332c209c1296e27f6a8
+  languageName: node
+  linkType: hard
+
 "wagmi@npm:2.19.5":
   version: 2.19.5
   resolution: "wagmi@npm:2.19.5"
@@ -18344,6 +19825,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"ws@npm:^8.21.3":
+  version: 8.22.0
+  resolution: "ws@npm:8.22.0"
+  peerDependencies:
+    bufferutil: ^4.0.1
+    utf-8-validate: ">=5.0.2"
+  peerDependenciesMeta:
+    bufferutil:
+      optional: true
+    utf-8-validate:
+      optional: true
+  checksum: 10/ed771c2766bdb5724a66872f60ffc1a39f06e1a5bc8849f453c273e97c91a40ed5a224f06dc0e22f44b4a9e03938bf746fc5938d6887433cc0f4c416237d3b10
+  languageName: node
+  linkType: hard
+
 "wsl-utils@npm:^0.4.0":
   version: 0.4.0
   resolution: "wsl-utils@npm:0.4.0"
@@ -18569,7 +20065,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zod@npm:^3.22.4, zod@npm:^3.23.8, zod@npm:^3.25.76":
+"zod@npm:^3.22.4, zod@npm:^3.23.8, zod@npm:^3.24.2, zod@npm:^3.25.76":
   version: 3.25.76
   resolution: "zod@npm:3.25.76"
   checksum: 10/f0c963ec40cd96858451d1690404d603d36507c1fc9682f2dae59ab38b578687d542708a7fdbf645f77926f78c9ed558f57c3d3aa226c285f798df0c4da16995
